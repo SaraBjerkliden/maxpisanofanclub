@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Max Pisano Fan Club</title>
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    if (sessionStorage.getItem('mpfc_auth') !== '1') {
+      window.location.replace('login.html');
+    }
+  </script>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <nav class="nav">
+      <span class="logo">MAX PISANO</span>
+      <ul>
+        <li><a href="#om">Om Max</a></li>
+        <li><a href="#tv">TV & Media</a></li>
+        <li><a href="#lopp">Lopp & Äventyr</a></li>
+        <li><a href="#podcast">Podcasts</a></li>
+        <li><a href="#hammarby">Bajen</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <div class="hero-content">
+      <p class="hero-tag">Ultra Adventure Runner</p>
+      <h1>Max Pisano</h1>
+      <p class="hero-sub">Springer längre, klättrar högre, lever starkare.</p>
+      <a href="#om" class="btn">Lär känna Max</a>
+    </div>
+    <div class="hero-scroll">&#8595;</div>
+  </header>
+
+  <!-- OM MAX -->
+  <section id="om" class="section section-light">
+    <div class="container two-col">
+      <div class="col-text">
+        <span class="section-label">Om Max</span>
+        <h2>Från Stockholm till bergstoppar</h2>
+        <p>
+          Max Giovanni Pisano är en svensk <strong>ultra adventure runner</strong> baserad i Stockholm.
+          Med ett hjärta för extrema distanser och vildmarksäventyr har han sprungit hundratals mil
+          i det svenska landskapet – från Ölands kustlinje till Kebnekaises topp.
+        </p>
+        <p>
+          Han är en glad kille nära till skratt och känslor. Trots sina unga 31 år har han redan
+          gråa hårstrån i skägget – kan det vara för att han bryr sig om sina medmänniskor så mycket?
+        </p>
+        <p>
+          Hemma har han sin katt <strong>Kapten Röd</strong> och sin underbara sambo <strong>Sara</strong>
+          som han älskar mer än allt.
+        </p>
+        <div class="stats-row">
+          <div class="stat">
+            <span class="stat-num">160<small>km</small></span>
+            <span class="stat-label">Öland, ett sträck</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">4</span>
+            <span class="stat-label">TV-serier</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">235K<small>kr</small></span>
+            <span class="stat-label">Insamlat till UNHCR</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-image">
+        <div class="image-placeholder">
+          <div class="img-icon">&#127939;</div>
+          <p>@maxpisano</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TV & MEDIA -->
+  <section id="tv" class="section section-dark">
+    <div class="container">
+      <span class="section-label light">TV & Media</span>
+      <h2>På skärmen</h2>
+      <p class="section-intro">
+        Max har syns i flera av Sveriges mest omtalade TV-program – alltid med full fart och 100 % engagemang.
+      </p>
+      <div class="cards">
+
+        <div class="card">
+          <div class="card-icon">&#127981;</div>
+          <h3>Elitstyrkans hemligheter</h3>
+          <p class="card-meta">TV4 &bull; 2021</p>
+          <p>
+            Den svenska versionen av SAS: Who Dares Wins. 18 deltagare genomgår ett extremt urval
+            inspirerat av Försvarsmaktens elitförband SOG. Max visade vad han är gjord av.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#128170;</div>
+          <h3>Gladiatorerna</h3>
+          <p class="card-meta">TV &bull; Sverige</p>
+          <p>
+            En av Sveriges mest ikoniska tävlingsserier. Max gick upp mot landets starkaste
+            gladiatorer och bevisade att snabbhet och uthållighet är en vinnande kombination.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#127947;</div>
+          <h3>Atleterna</h3>
+          <p class="card-meta">TV &bull; Sverige</p>
+          <p>
+            Ett program som hyllar elitidrottarnas hängivenhet och träning. Max medverkan lyfte
+            fram ultralöpningens unika krav på kropp och psyke.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">&#10084;&#65039;</div>
+          <h3>Hemliga beundrare</h3>
+          <p class="card-meta">Viaplay &bull; Sverige</p>
+          <p>
+            I detta underhållande dejtingformat fick Max en annan sida av sin personlighet visa sig –
+            charm, humor och äkthet i rampljuset.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LOPP & ÄVENTYR -->
+  <section id="lopp" class="section section-accent">
+    <div class="container">
+      <span class="section-label">Lopp &amp; Äventyr</span>
+      <h2>Milstolpar</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2022</span>
+            <h3>160 km över Öland för UNHCR</h3>
+            <p>
+              Tillsammans med profilen Clara Henry sprang Max 160 kilometer från Långe Jan i söder
+              till Långe Erik i norr – på 36 timmar och 32 minuter. Loppet samlade in
+              <strong>235 530 kr</strong> till UNHCR och fick stor medieuppmärksamhet i bl.a. SVT.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">Löpande</span>
+            <h3>Kebnekaise – löpning &amp; klättring</h3>
+            <p>
+              Max sprang till Kebnekaise och besteg toppen – ett äventyr som kombinerade ultra-löpning
+              med bergsklättring i Lapplands vildmark.
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">Pågående</span>
+            <h3>Ultra Adventure Running</h3>
+            <p>
+              Max fortsätter att utforska Sverige och världen med löparskor på fötterna. Följ hans
+              resor och äventyr på Instagram <strong>@maxpisano</strong>.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PODCASTS -->
+  <section id="podcast" class="section section-light">
+    <div class="container">
+      <span class="section-label">I etern</span>
+      <h2>Lyssna på Max</h2>
+      <p class="section-intro">Max har gästat ett flertal svenska poddar och delat med sig av sina erfarenheter.</p>
+      <div class="podcast-grid">
+        <div class="podcast-card">
+          <div class="podcast-icon">&#127911;</div>
+          <h4>Maratonpodden</h4>
+          <p>Avsnitt #216 – Max och Marcus Brandt från Elitstyrkans hemligheter</p>
+        </div>
+        <div class="podcast-card">
+          <div class="podcast-icon">&#127911;</div>
+          <h4>Måndagsvibe</h4>
+          <p>Avsnitt 96 – Max från Elitstyrkans hemligheter gästar Hanna och Lojsan</p>
+        </div>
+        <div class="podcast-card">
+          <div class="podcast-icon">&#127911;</div>
+          <h4>ROOKIIS</h4>
+          <p>Ultra adventure running – Max är tillbaka och berättar om sina senaste äventyr</p>
+        </div>
+        <div class="podcast-card">
+          <div class="podcast-icon">&#127911;</div>
+          <h4>Kan Jag Så Kan Du</h4>
+          <p>Avsnitt 41 – Max Pisano del 2, inspiration och personlig utveckling</p>
+        </div>
+        <div class="podcast-card">
+          <div class="podcast-icon">&#127911;</div>
+          <h4>Pace on Earth</h4>
+          <p>Avsnitt #244 – Race report från 100 miles på Öland med Clara Henry</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HAMMARBY -->
+  <section id="hammarby" class="section section-hammarby">
+    <div class="container">
+      <span class="section-label light">Bajen forever</span>
+      <h2>Hammarbysupportern Max</h2>
+      <div class="hammarby-grid">
+        <div class="hammarby-text">
+          <p>
+            Utanför löpspåren och TV-skärmarna finns det en sak som Max alltid bär med sig –
+            kärleken till <strong>Hammarby IF</strong>. Max är en gedigen Bajen-supporter och
+            delar klubbens gröna färger med stolthet.
+          </p>
+          <p>
+            Hammarby IF, grundad 1889 i Södermalm, Stockholm, är mer än bara en fotbollsklubb –
+            det är en livsstil och en identitet. Bajens motto <em>"Alltid Bajen"</em> speglar
+            precis den mentalitet Max tar med sig ut på löpbanorna: aldrig ge upp, alltid kämpa.
+          </p>
+          <p>
+            Precis som Hammarby IF kämpar Max för att nå toppen – oavsett om det gäller
+            Allsvenskan eller 100 miles på Öland.
+          </p>
+          <div class="hammarby-badge">
+            <span class="badge-icon">&#9917;</span>
+            <div>
+              <strong>Hammarby IF</strong>
+              <span>Grundad 1889 &bull; Södermalm, Stockholm</span>
+            </div>
+          </div>
+        </div>
+        <div class="hammarby-facts">
+          <h3>Bajens fakta</h3>
+          <ul class="facts-list">
+            <li>
+              <span class="fact-icon">&#127960;</span>
+              <div><strong>Tele2 Arena</strong> – Hemmaarena med plats för ~30 000 åskådare</div>
+            </li>
+            <li>
+              <span class="fact-icon">&#127381;</span>
+              <div><strong>Grönt &amp; vitt</strong> – Bajens stolta färger sedan 1889</div>
+            </li>
+            <li>
+              <span class="fact-icon">&#127942;</span>
+              <div><strong>SM-guld</strong> – Allsvenskan-mästare flera gånger</div>
+            </li>
+            <li>
+              <span class="fact-icon">&#10084;&#65039;</span>
+              <div><strong>Bajenandan</strong> – En av Sveriges mest passionerade supporterkulturer</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT / SOCIAL -->
+  <section id="kontakt" class="section section-dark hero-footer">
+    <div class="container center">
+      <span class="section-label light">Följ resan</span>
+      <h2>Hitta Max online</h2>
+      <p class="section-intro light">
+        Följ Max äventyr, träning och insperation direkt på sociala medier.
+      </p>
+      <div class="social-links">
+        <a class="social-btn" href="https://www.instagram.com/maxpisano/" target="_blank" rel="noopener">
+          <span class="social-icon">&#128247;</span> Instagram @maxpisano
+        </a>
+        <a class="social-btn" href="https://se.linkedin.com/in/max-pisano-4241322a8" target="_blank" rel="noopener">
+          <span class="social-icon">&#128188;</span> LinkedIn
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Fan page &ndash; Max Pisano &bull; Ultra Adventure Runner &bull; Stockholm, Sverige</p>
+    <p class="footer-small">Denna sida är en inofficiell fanpage och är inte kopplad till Max Pisano officiellt.</p>
+  </footer>
+
+</body>
+</html>
